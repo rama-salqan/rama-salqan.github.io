@@ -1,0 +1,536 @@
+{
+  "profile": {
+    "name": "Rama Abu Al Salqan",
+    "fullName": "Rama Ibrahim Abu Al Salqan",
+    "role": "Full Stack Software Engineer",
+    "location": "Amman, Jordan",
+    "email": "rama.abusalqan@gmail.com",
+    "phone": "+962 799422579",
+    "phoneHref": "tel:+962799422579",
+    "linkedin": "https://www.linkedin.com/in/rama-abu-al-salqan-a25444266",
+    "github": "https://github.com/rama-salqan",
+    "cv": "/assets/Rama-Abu-Al-Salqan-CV.pdf",
+    "photo": "/assets/rammosh2.jpeg",
+    "heroVideo": "/assets/rammosh.mp4",
+    "summary": "Software Engineering graduate from Princess Sumaya University for Technology with hands-on experience in full-stack and backend development, REST API development, database management and web application deployment. I work with Angular, React, .NET C#, Node.js, SQL Server, MongoDB, Flutter and Firebase, and I enjoy building scalable systems that deliver real impact.",
+    "info": [
+      {
+        "icon": "briefcase",
+        "label": "Current role",
+        "value": "Full Stack Developer @ DigiOps"
+      },
+      {
+        "icon": "mortarboard",
+        "label": "Degree",
+        "value": "B.Sc. Software Engineering, PSUT"
+      },
+      {
+        "icon": "flag",
+        "label": "Nationality",
+        "value": "Jordanian"
+      },
+      {
+        "icon": "geo-alt",
+        "label": "Based in",
+        "value": "Amman, Jordan"
+      },
+      {
+        "icon": "translate",
+        "label": "Languages",
+        "value": "Arabic (Native), English (Fluent)"
+      },
+      {
+        "icon": "cake2",
+        "label": "Born",
+        "value": "April 2003"
+      }
+    ],
+    "stats": [
+      {
+        "value": "3",
+        "label": "Companies"
+      },
+      {
+        "value": "6+",
+        "label": "Projects"
+      },
+      {
+        "value": "10+",
+        "label": "Technologies"
+      }
+    ]
+  },
+  "experience": [
+    {
+      "role": "Full Stack Developer",
+      "company": "DigiOps",
+      "location": "Jordan",
+      "period": "Jun 2026 – Present",
+      "current": true,
+      "points": [
+        "Developed and integrated AI-powered application features using Flutter (Dart) and MongoDB.",
+        "Built web applications with React and Node.js on Firebase, and migrated an existing app's database from Firebase to MongoDB.",
+        "Integrated e-invoicing and implemented billing & payment integrations with platforms such as CliQ and PayTabs."
+      ],
+      "tags": [
+        "Flutter",
+        "React",
+        "Node.js",
+        "MongoDB",
+        "Firebase",
+        "PayTabs",
+        "CliQ"
+      ]
+    },
+    {
+      "role": "Full Stack Developer Intern",
+      "company": "Arrow IT",
+      "location": "Jordan",
+      "period": "May 2025 – Aug 2025",
+      "points": [
+        "Worked on enterprise-level applications using Angular (frontend), .NET C# (backend) and SQL Server (database).",
+        "Developed and integrated REST APIs for backend services and frontend communication.",
+        "Implemented UI components and handled database operations and API testing."
+      ],
+      "tags": [
+        "Angular",
+        ".NET C#",
+        "SQL Server",
+        "REST APIs"
+      ]
+    },
+    {
+      "role": "Front-end Intern",
+      "company": "Madfoatcom",
+      "location": "Jordan",
+      "period": "Oct 2023 – Mar 2024",
+      "points": [
+        "Built an Angular application from scratch alongside JavaScript, Node.js, HTML and CSS."
+      ],
+      "tags": [
+        "Angular",
+        "JavaScript",
+        "Node.js",
+        "HTML",
+        "CSS"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Software Engineering",
+      "school": "Princess Sumaya University for Technology",
+      "location": "Amman, Jordan",
+      "period": "Oct 2021 – Sep 2025",
+      "points": [
+        "Graduation project: Athar — a donation & volunteering platform built with Flutter and Firebase.",
+        "Research project with professors: Authenticity Ace — QR-based product authenticity verification.",
+        "Coursework in software design, databases, web & mobile development, OOP and Agile/Scrum."
+      ]
+    },
+    {
+      "degree": "Hackathons & Competitions",
+      "icon": "trophy-fill",
+      "school": "Gazathon Hackathon · Sumo Robotics Competition",
+      "location": "Jordan",
+      "period": "2024",
+      "points": [
+        "Gazathon: worked on healthcare solutions for war-affected areas in Gaza.",
+        "Built and competed with a robot in the Sumo Robotics Competition."
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "title": "PHP Certificate",
+      "issuer": "W3Schools",
+      "year": "2025"
+    },
+    {
+      "title": "Gazathon Hackathon",
+      "issuer": "Healthcare solutions for war-affected areas in Gaza",
+      "year": "2024"
+    },
+    {
+      "title": "Sumo Robotics Competition",
+      "issuer": "Participant",
+      "year": "2024"
+    }
+  ],
+  "skills": [
+    {
+      "group": "Frontend",
+      "icon": "window",
+      "items": [
+        "Angular",
+        "React",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "group": "Backend",
+      "icon": "hdd-stack",
+      "items": [
+        ".NET C#",
+        "Node.js",
+        "Express",
+        "PHP",
+        "Firebase Functions"
+      ]
+    },
+    {
+      "group": "Mobile",
+      "icon": "phone",
+      "items": [
+        "Flutter",
+        "Dart",
+        "Firebase"
+      ]
+    },
+    {
+      "group": "Databases",
+      "icon": "database",
+      "items": [
+        "SQL Server",
+        "MongoDB",
+        "PostgreSQL",
+        "Firebase",
+        "MySQL"
+      ]
+    },
+    {
+      "group": "APIs & Integrations",
+      "icon": "plug",
+      "items": [
+        "REST APIs",
+        "AI Integration",
+        "E-invoicing",
+        "Payment & Billing",
+        "Meta Developer Tools"
+      ]
+    },
+    {
+      "group": "Deployment",
+      "icon": "cloud-upload",
+      "items": [
+        "Render",
+        "Cloud Deployment",
+        "App Store Connect",
+        "TestFlight"
+      ]
+    },
+    {
+      "group": "Languages",
+      "icon": "code-slash",
+      "items": [
+        "C",
+        "C++",
+        "Java",
+        "Dart",
+        "JavaScript",
+        "C#"
+      ]
+    },
+    {
+      "group": "Tools & Concepts",
+      "icon": "tools",
+      "items": [
+        "Git",
+        "GitHub",
+        "GitLab",
+        "Android Studio",
+        "Visual Studio",
+        "VS Code",
+        "Figma",
+        "OOP",
+        "MVC",
+        "Agile / Scrum"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "slug": "samman",
+      "title": "Al Samman — Genuine Leather Store",
+      "subtitle": "E-commerce leather exhibition platform",
+      "category": "web",
+      "featured": true,
+      "role": "Team Leader & Backend Developer",
+      "summary": "Bilingual (English / Arabic) storefront and secure admin CMS for a family leather business running since 1976 — products, categories, videos and moderated customer reviews.",
+      "points": [
+        "Developed the backend with Node.js and Express following the MVC architecture.",
+        "Built REST APIs (public /user-api and admin /admin-api) with full CRUD for products, categories, videos and reviews.",
+        "JWT access/refresh-token auth, bcrypt, Helmet and rate limiting for the admin dashboard.",
+        "PostgreSQL with Knex migrations & seeds; Cloudinary for image and video storage.",
+        "Deployed the full web application on Render.",
+        "Led the team: coordinated tasks and tracked project progress."
+      ],
+      "tags": [
+        "React",
+        "Vite",
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "Knex",
+        "Cloudinary",
+        "i18n EN/AR",
+        "Render"
+      ],
+      "repo": "rama-salqan/al-samman-leather",
+      "cover": "/media/samman/1.webp",
+      "images": [
+        "/media/samman/1.webp",
+        "/media/samman/2.webp",
+        "/media/samman/3.webp",
+        "/media/samman/4.webp"
+      ],
+      "video": "/media/samman/demo.webm",
+      "device": "desktop"
+    },
+    {
+      "slug": "rafeeq",
+      "title": "Rafeeq · رفيق",
+      "subtitle": "Breast cancer screening navigation for Jordan",
+      "category": "web",
+      "featured": true,
+      "role": "Software Engineer & App Developer (team of 5)",
+      "summary": "A bilingual (English / Arabic) web app that guides people in Jordan from awareness to a completed breast cancer screening — handling fear, distance, transport, having no one to go with, and hearing barriers.",
+      "points": [
+        "Built the full stack: Node.js + Express API (route → controller → service → model) and a React + Vite client.",
+        "MongoDB with 12 Mongoose collections, shared Zod schemas for validation on both client and server.",
+        "Personal screening plan, accredited center finder with online booking, buddy (volunteer) matching and taxi booking.",
+        "Accessibility: Jordanian Sign Language assistant, read-aloud mode, text sizes, RTL Arabic and gender-neutral copy.",
+        "Role-based portals for users, center staff, volunteers and admins, plus subscription plans for health centers.",
+        "Cron reminder jobs, mocked SMS / identity adapters, Vitest + Supertest API tests, installable PWA deployed on Render."
+      ],
+      "tags": [
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Zod",
+        "i18n EN/AR",
+        "PWA",
+        "Render"
+      ],
+      "repo": "rama-salqan/rafeeq",
+      "cover": "/media/rafeeq/1.webp",
+      "images": [
+        "/media/rafeeq/1.webp",
+        "/media/rafeeq/2.webp",
+        "/media/rafeeq/3.webp",
+        "/media/rafeeq/4.webp",
+        "/media/rafeeq/5.webp",
+        "/media/rafeeq/6.webp",
+        "/media/rafeeq/7.webp",
+        "/media/rafeeq/8.webp"
+      ],
+      "video": "/media/rafeeq/demo.webm",
+      "device": "desktop"
+    },
+    {
+      "slug": "athar",
+      "title": "Athar",
+      "subtitle": "Graduation project — connecting generosity with need",
+      "category": "mobile",
+      "featured": true,
+      "role": "Flutter Developer (team of 3)",
+      "summary": "A platform connecting donors, people in need and verified charities across Jordan to donate items such as furniture, baby supplies and medical equipment.",
+      "points": [
+        "Phone-number login for individuals and email login with verification certificate for charities.",
+        "Post, request or volunteer — with real-time updates, notifications and private chat after a request is accepted.",
+        "Points for donations and volunteering that can be exchanged for rewards, plus a trust-based rating system.",
+        "Charity campaigns with donate / volunteer options and an automatic checklist when campaigns end.",
+        "Promotes resource sharing, reduces waste and encourages volunteering."
+      ],
+      "tags": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "Cloud Firestore",
+        "Firebase Auth"
+      ],
+      "repo": "rama-salqan/Athar",
+      "cover": "/media/athar/1.webp",
+      "images": [
+        "/media/athar/1.webp",
+        "/media/athar/2.webp",
+        "/media/athar/3.webp",
+        "/media/athar/4.webp",
+        "/media/athar/5.webp",
+        "/media/athar/6.webp",
+        "/media/athar/7.webp"
+      ],
+      "video": "/media/athar/demo.mp4",
+      "device": "phone"
+    },
+    {
+      "slug": "ace",
+      "title": "Authenticity Ace",
+      "subtitle": "Research project with professors",
+      "category": "mobile",
+      "featured": true,
+      "role": "Flutter Developer",
+      "summary": "Lets users scan QR codes on cleaning products to verify authenticity against a secure serial-number database.",
+      "points": [
+        "QR scanning that instantly flags a product as Authentic or Counterfeit, with scan counts.",
+        "Points-based reward system for frequent users.",
+        "Vendor dashboard with statistics and maps of counterfeit activity by region and product type, plus Excel/CSV report export.",
+        "Redesigned UI: Material 3 theme with gradient headers, a clear authentic / counterfeit result screen and a modern vendor dashboard.",
+        "Designed to protect brand integrity and empower informed purchasing decisions."
+      ],
+      "tags": [
+        "Flutter",
+        "Dart",
+        "Firebase Auth",
+        "Cloud Firestore",
+        "Firebase Storage",
+        "Google Maps",
+        "fl_chart"
+      ],
+      "repo": "rama-salqan/Authenticity-Ace",
+      "cover": "/media/ace/1.webp",
+      "images": [
+        "/media/ace/1.webp",
+        "/media/ace/2.webp",
+        "/media/ace/3.webp",
+        "/media/ace/4.webp",
+        "/media/ace/5.webp",
+        "/media/ace/6.webp",
+        "/media/ace/7.webp"
+      ],
+      "device": "phone"
+    },
+    {
+      "slug": "electricity",
+      "title": "Jordan Electricity Transactions App",
+      "subtitle": "Competition project",
+      "category": "mobile",
+      "role": "Flutter Developer",
+      "summary": "An Arabic Flutter app, built for a competition, that lets electricity customers sign in with their phone number and submit common service requests online instead of visiting a branch.",
+      "points": [
+        "Phone-number sign-in with SMS verification (Firebase Auth) and a customer profile with national ID.",
+        "Request forms for disconnecting / reconnecting power, meter inspection, meter status letters and tariff changes, with document uploads.",
+        "Search across all transaction types and a “My transactions” tab to follow submitted requests.",
+        "Data stored in Cloud Firestore and Firebase Storage; state managed with Provider."
+      ],
+      "tags": [
+        "Flutter",
+        "Dart",
+        "Firebase Auth",
+        "Cloud Firestore",
+        "Firebase Storage",
+        "Provider"
+      ],
+      "repo": "rama-salqan/electricity-transactions-app",
+      "cover": "/media/electricity/1.webp",
+      "images": [
+        "/media/electricity/1.webp",
+        "/media/electricity/2.webp",
+        "/media/electricity/3.webp",
+        "/media/electricity/4.webp",
+        "/media/electricity/5.webp"
+      ],
+      "device": "phone"
+    },
+    {
+      "slug": "exam",
+      "title": "Online Exam App",
+      "subtitle": "Teacher & student test builder",
+      "category": "mobile",
+      "role": "Flutter Developer",
+      "summary": "A Flutter app where teachers create timed tests and students sign up to take them.",
+      "points": [
+        "Redesigned Material 3 interface with a clean indigo/violet theme.",
+        "Role picker with separate sign-up flows for students and teachers, including profile photo upload and validation.",
+        "Teachers create a test with subject, duration and number of questions.",
+        "Question editor supporting multiple-choice and checklist questions with correct-answer marking.",
+        "Teacher dashboard with saved tests, stats and a profile page."
+      ],
+      "tags": [
+        "Flutter",
+        "Dart",
+        "Material 3"
+      ],
+      "repo": "rama-salqan/online-exam-app",
+      "cover": "/media/exam/1.webp",
+      "images": [
+        "/media/exam/1.webp",
+        "/media/exam/2.webp",
+        "/media/exam/3.webp",
+        "/media/exam/4.webp",
+        "/media/exam/5.webp",
+        "/media/exam/6.webp"
+      ],
+      "device": "phone"
+    },
+    {
+      "slug": "fitness",
+      "title": "Fitness Life",
+      "subtitle": "24-hour gym website",
+      "category": "web",
+      "role": "Web Developer",
+      "summary": "Multi-page website for “Fitness Life — The Fitness Factory”, a 24-hour gym, with membership plans and online sign-up.",
+      "points": [
+        "Redesigned dark, responsive theme shared across Home, About, Membership and Contact pages.",
+        "Weekly class timetable, team section and pricing cards for every membership plan.",
+        "Sign-up form that stores members' personal information in MySQL through PHP.",
+        "“Check if member” lookup against the customers database."
+      ],
+      "tags": [
+        "HTML",
+        "CSS",
+        "PHP",
+        "MySQL"
+      ],
+      "repo": "rama-salqan/fitness-life",
+      "cover": "/media/fitness/1.webp",
+      "images": [
+        "/media/fitness/1.webp",
+        "/media/fitness/2.webp",
+        "/media/fitness/3.webp",
+        "/media/fitness/4.webp",
+        "/media/fitness/5.webp",
+        "/media/fitness/6.webp",
+        "/media/fitness/7.webp"
+      ],
+      "video": "/media/fitness/demo.webm",
+      "device": "desktop"
+    },
+    {
+      "slug": "animal",
+      "title": "Animal Life Defenders",
+      "subtitle": "Wildlife conservation website",
+      "category": "web",
+      "role": "Web Developer",
+      "summary": "“Be a voice for wildlife” — an awareness website about endangered wild and sea animals with a volunteer Join Us form.",
+      "points": [
+        "Redesigned responsive theme shared across Home, Wild Life, Sea Life, Contact and Join Us pages.",
+        "Endangered-animal cards with conservation status and strategy sections for land and sea life.",
+        "Join Us membership form with payment method and site rating, stored in MySQL through PHP.",
+        "Members table rendered from the database after sign-up."
+      ],
+      "tags": [
+        "HTML",
+        "CSS",
+        "PHP",
+        "MySQL"
+      ],
+      "repo": "rama-salqan/animal-life-defenders",
+      "cover": "/media/animal/1.webp",
+      "images": [
+        "/media/animal/1.webp",
+        "/media/animal/2.webp",
+        "/media/animal/3.webp",
+        "/media/animal/4.webp",
+        "/media/animal/5.webp",
+        "/media/animal/6.webp",
+        "/media/animal/7.webp"
+      ],
+      "video": "/media/animal/demo.webm",
+      "device": "desktop"
+    }
+  ]
+}
