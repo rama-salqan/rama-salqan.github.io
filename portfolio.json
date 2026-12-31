@@ -127,21 +127,18 @@
         "Coursework in software design, databases, web & mobile development, OOP and Agile/Scrum."
       ],
       "certificate": "/media/certificates/degree.webp"
-    },
-    {
-      "degree": "Hackathons & Competitions",
-      "icon": "trophy-fill",
-      "school": "Gazathon Hackathon · Sumo Robotics Competition",
-      "location": "Jordan",
-      "period": "2024",
-      "points": [
-        "Gazathon: worked on healthcare solutions for war-affected areas in Gaza.",
-        "Built and competed with a robot in the Sumo Robotics Competition."
-      ],
-      "certificate": "/media/certificates/gazathon.webp"
     }
   ],
   "certificates": [
+    {
+      "title": "Certified PHP Developer",
+      "issuer": "W3Schools",
+      "year": "Jan 2025",
+      "icon": "filetype-php",
+      "subtitle": "Professional level",
+      "meta": "Passed the W3Schools PHP certification exam",
+      "image": "/media/certificates/php.webp"
+    },
     {
       "title": "Smart Systems Design using Arduino",
       "subtitle": "Level 3: Smart Robotics",
@@ -161,15 +158,6 @@
       "image": "/media/certificates/arduino-2.webp"
     },
     {
-      "title": "Smart Systems Design using Arduino",
-      "subtitle": "Level 1: Fundamentals",
-      "issuer": "Golden Brains Academy",
-      "year": "Oct 2023",
-      "meta": "15 hours · Classroom training",
-      "icon": "cpu",
-      "image": "/media/certificates/arduino-1.webp"
-    },
-    {
       "title": "Gazathon Hackathon",
       "subtitle": "Certificate of appreciation",
       "issuer": "Al-Quds Club · Al Hussein Technical University",
@@ -179,16 +167,20 @@
       "image": "/media/certificates/gazathon.webp"
     },
     {
-      "title": "PHP Certificate",
-      "issuer": "W3Schools",
-      "year": "2025",
-      "icon": "filetype-php"
-    },
-    {
       "title": "Sumo Robotics Competition",
       "issuer": "Participant",
       "year": "2024",
-      "icon": "robot"
+      "icon": "robot",
+      "meta": "Built and competed with a robot in the Sumo Robotics Competition"
+    },
+    {
+      "title": "Smart Systems Design using Arduino",
+      "subtitle": "Level 1: Fundamentals",
+      "issuer": "Golden Brains Academy",
+      "year": "Oct 2023",
+      "meta": "15 hours · Classroom training",
+      "icon": "cpu",
+      "image": "/media/certificates/arduino-1.webp"
     }
   ],
   "skills": [
@@ -286,44 +278,6 @@
   ],
   "projects": [
     {
-      "slug": "samman",
-      "title": "Al Samman — Genuine Leather Store",
-      "subtitle": "E-commerce leather exhibition platform",
-      "category": "web",
-      "featured": true,
-      "role": "Team Leader & Backend Developer",
-      "summary": "Bilingual (English / Arabic) storefront and secure admin CMS for a family leather business running since 1976 — products, categories, videos and moderated customer reviews.",
-      "points": [
-        "Developed the backend with Node.js and Express following the MVC architecture.",
-        "Built REST APIs (public /user-api and admin /admin-api) with full CRUD for products, categories, videos and reviews.",
-        "JWT access/refresh-token auth, bcrypt, Helmet and rate limiting for the admin dashboard.",
-        "PostgreSQL with Knex migrations & seeds; Cloudinary for image and video storage.",
-        "Deployed the full web application on Render.",
-        "Led the team: coordinated tasks and tracked project progress."
-      ],
-      "tags": [
-        "React",
-        "Vite",
-        "Node.js",
-        "Express",
-        "PostgreSQL",
-        "Knex",
-        "Cloudinary",
-        "i18n EN/AR",
-        "Render"
-      ],
-      "repo": "rama-salqan/al-samman-leather",
-      "cover": "/media/samman/1.webp",
-      "images": [
-        "/media/samman/1.webp",
-        "/media/samman/2.webp",
-        "/media/samman/3.webp",
-        "/media/samman/4.webp"
-      ],
-      "video": "/media/samman/demo.webm",
-      "device": "desktop"
-    },
-    {
       "slug": "rafeeq",
       "title": "Rafeeq · رفيق",
       "subtitle": "Breast cancer screening navigation for Jordan",
@@ -365,40 +319,42 @@
       "device": "desktop"
     },
     {
-      "slug": "athar",
-      "title": "Athar",
-      "subtitle": "Graduation project — connecting generosity with need",
-      "category": "mobile",
+      "slug": "samman",
+      "title": "Al Samman — Genuine Leather Store",
+      "subtitle": "E-commerce leather exhibition platform",
+      "category": "web",
       "featured": true,
-      "role": "Flutter Developer (team of 3)",
-      "summary": "A platform connecting donors, people in need and verified charities across Jordan to donate items such as furniture, baby supplies and medical equipment.",
+      "role": "Team Leader & Backend Developer",
+      "summary": "Bilingual (English / Arabic) storefront and secure admin CMS for a family leather business running since 1976 — products, categories, videos and moderated customer reviews.",
       "points": [
-        "Phone-number login for individuals and email login with verification certificate for charities.",
-        "Post, request or volunteer — with real-time updates, notifications and private chat after a request is accepted.",
-        "Points for donations and volunteering that can be exchanged for rewards, plus a trust-based rating system.",
-        "Charity campaigns with donate / volunteer options and an automatic checklist when campaigns end.",
-        "Promotes resource sharing, reduces waste and encourages volunteering."
+        "Developed the backend with Node.js and Express following the MVC architecture.",
+        "Built REST APIs (public /user-api and admin /admin-api) with full CRUD for products, categories, videos and reviews.",
+        "JWT access/refresh-token auth, bcrypt, Helmet and rate limiting for the admin dashboard.",
+        "PostgreSQL with Knex migrations & seeds; Cloudinary for image and video storage.",
+        "Deployed the full web application on Render.",
+        "Led the team: coordinated tasks and tracked project progress."
       ],
       "tags": [
-        "Flutter",
-        "Dart",
-        "Firebase",
-        "Cloud Firestore",
-        "Firebase Auth"
+        "React",
+        "Vite",
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "Knex",
+        "Cloudinary",
+        "i18n EN/AR",
+        "Render"
       ],
-      "repo": "rama-salqan/Athar",
-      "cover": "/media/athar/1.webp",
+      "repo": "rama-salqan/al-samman-leather",
+      "cover": "/media/samman/1.webp",
       "images": [
-        "/media/athar/1.webp",
-        "/media/athar/2.webp",
-        "/media/athar/3.webp",
-        "/media/athar/4.webp",
-        "/media/athar/5.webp",
-        "/media/athar/6.webp",
-        "/media/athar/7.webp"
+        "/media/samman/1.webp",
+        "/media/samman/2.webp",
+        "/media/samman/3.webp",
+        "/media/samman/4.webp"
       ],
-      "video": "/media/athar/demo.mp4",
-      "device": "phone"
+      "video": "/media/samman/demo.webm",
+      "device": "desktop"
     },
     {
       "slug": "ace",
@@ -438,35 +394,39 @@
       "device": "phone"
     },
     {
-      "slug": "electricity",
-      "title": "Jordan Electricity Transactions App",
-      "subtitle": "Competition project",
+      "slug": "athar",
+      "title": "Athar",
+      "subtitle": "Graduation project — connecting generosity with need",
       "category": "mobile",
-      "role": "Flutter Developer",
-      "summary": "An Arabic Flutter app, built for a competition, that lets electricity customers sign in with their phone number and submit common service requests online instead of visiting a branch.",
+      "featured": true,
+      "role": "Flutter Developer (team of 3)",
+      "summary": "A platform connecting donors, people in need and verified charities across Jordan to donate items such as furniture, baby supplies and medical equipment.",
       "points": [
-        "Phone-number sign-in with SMS verification (Firebase Auth) and a customer profile with national ID.",
-        "Request forms for disconnecting / reconnecting power, meter inspection, meter status letters and tariff changes, with document uploads.",
-        "Search across all transaction types and a “My transactions” tab to follow submitted requests.",
-        "Data stored in Cloud Firestore and Firebase Storage; state managed with Provider."
+        "Phone-number login for individuals and email login with verification certificate for charities.",
+        "Post, request or volunteer — with real-time updates, notifications and private chat after a request is accepted.",
+        "Points for donations and volunteering that can be exchanged for rewards, plus a trust-based rating system.",
+        "Charity campaigns with donate / volunteer options and an automatic checklist when campaigns end.",
+        "Promotes resource sharing, reduces waste and encourages volunteering."
       ],
       "tags": [
         "Flutter",
         "Dart",
-        "Firebase Auth",
+        "Firebase",
         "Cloud Firestore",
-        "Firebase Storage",
-        "Provider"
+        "Firebase Auth"
       ],
-      "repo": "rama-salqan/electricity-transactions-app",
-      "cover": "/media/electricity/1.webp",
+      "repo": "rama-salqan/Athar",
+      "cover": "/media/athar/1.webp",
       "images": [
-        "/media/electricity/1.webp",
-        "/media/electricity/2.webp",
-        "/media/electricity/3.webp",
-        "/media/electricity/4.webp",
-        "/media/electricity/5.webp"
+        "/media/athar/1.webp",
+        "/media/athar/2.webp",
+        "/media/athar/3.webp",
+        "/media/athar/4.webp",
+        "/media/athar/5.webp",
+        "/media/athar/6.webp",
+        "/media/athar/7.webp"
       ],
+      "video": "/media/athar/demo.mp4",
       "device": "phone"
     },
     {
@@ -499,6 +459,39 @@
         "/media/exam/6.webp"
       ],
       "device": "phone"
+    },
+    {
+      "slug": "animal",
+      "title": "Animal Life Defenders",
+      "subtitle": "Wildlife conservation website",
+      "category": "web",
+      "role": "Web Developer",
+      "summary": "“Be a voice for wildlife” — an awareness website about endangered wild and sea animals with a volunteer Join Us form.",
+      "points": [
+        "Redesigned responsive theme shared across Home, Wild Life, Sea Life, Contact and Join Us pages.",
+        "Endangered-animal cards with conservation status and strategy sections for land and sea life.",
+        "Join Us membership form with payment method and site rating, stored in MySQL through PHP.",
+        "Members table rendered from the database after sign-up."
+      ],
+      "tags": [
+        "HTML",
+        "CSS",
+        "PHP",
+        "MySQL"
+      ],
+      "repo": "rama-salqan/animal-life-defenders",
+      "cover": "/media/animal/1.webp",
+      "images": [
+        "/media/animal/1.webp",
+        "/media/animal/2.webp",
+        "/media/animal/3.webp",
+        "/media/animal/4.webp",
+        "/media/animal/5.webp",
+        "/media/animal/6.webp",
+        "/media/animal/7.webp"
+      ],
+      "video": "/media/animal/demo.webm",
+      "device": "desktop"
     },
     {
       "slug": "fitness",
@@ -534,37 +527,36 @@
       "device": "desktop"
     },
     {
-      "slug": "animal",
-      "title": "Animal Life Defenders",
-      "subtitle": "Wildlife conservation website",
-      "category": "web",
-      "role": "Web Developer",
-      "summary": "“Be a voice for wildlife” — an awareness website about endangered wild and sea animals with a volunteer Join Us form.",
+      "slug": "electricity",
+      "title": "Jordan Electricity Transactions App",
+      "subtitle": "Competition project",
+      "category": "mobile",
+      "role": "Flutter Developer",
+      "summary": "An Arabic Flutter app, built for a competition, that lets electricity customers sign in with their phone number and submit common service requests online instead of visiting a branch.",
       "points": [
-        "Redesigned responsive theme shared across Home, Wild Life, Sea Life, Contact and Join Us pages.",
-        "Endangered-animal cards with conservation status and strategy sections for land and sea life.",
-        "Join Us membership form with payment method and site rating, stored in MySQL through PHP.",
-        "Members table rendered from the database after sign-up."
+        "Phone-number sign-in with SMS verification (Firebase Auth) and a customer profile with national ID.",
+        "Request forms for disconnecting / reconnecting power, meter inspection, meter status letters and tariff changes, with document uploads.",
+        "Search across all transaction types and a “My transactions” tab to follow submitted requests.",
+        "Data stored in Cloud Firestore and Firebase Storage; state managed with Provider."
       ],
       "tags": [
-        "HTML",
-        "CSS",
-        "PHP",
-        "MySQL"
+        "Flutter",
+        "Dart",
+        "Firebase Auth",
+        "Cloud Firestore",
+        "Firebase Storage",
+        "Provider"
       ],
-      "repo": "rama-salqan/animal-life-defenders",
-      "cover": "/media/animal/1.webp",
+      "repo": "rama-salqan/electricity-transactions-app",
+      "cover": "/media/electricity/1.webp",
       "images": [
-        "/media/animal/1.webp",
-        "/media/animal/2.webp",
-        "/media/animal/3.webp",
-        "/media/animal/4.webp",
-        "/media/animal/5.webp",
-        "/media/animal/6.webp",
-        "/media/animal/7.webp"
+        "/media/electricity/1.webp",
+        "/media/electricity/2.webp",
+        "/media/electricity/3.webp",
+        "/media/electricity/4.webp",
+        "/media/electricity/5.webp"
       ],
-      "video": "/media/animal/demo.webm",
-      "device": "desktop"
+      "device": "phone"
     }
   ]
 }
