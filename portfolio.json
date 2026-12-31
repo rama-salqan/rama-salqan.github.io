@@ -125,7 +125,8 @@
         "Graduation project: Athar — a donation & volunteering platform built with Flutter and Firebase.",
         "Research project with professors: Authenticity Ace — QR-based product authenticity verification.",
         "Coursework in software design, databases, web & mobile development, OOP and Agile/Scrum."
-      ]
+      ],
+      "certificate": "/media/certificates/degree.webp"
     },
     {
       "degree": "Hackathons & Competitions",
@@ -136,24 +137,58 @@
       "points": [
         "Gazathon: worked on healthcare solutions for war-affected areas in Gaza.",
         "Built and competed with a robot in the Sumo Robotics Competition."
-      ]
+      ],
+      "certificate": "/media/certificates/gazathon.webp"
     }
   ],
   "certificates": [
     {
-      "title": "PHP Certificate",
-      "issuer": "W3Schools",
-      "year": "2025"
+      "title": "Smart Systems Design using Arduino",
+      "subtitle": "Level 3: Smart Robotics",
+      "issuer": "Golden Brains Academy",
+      "year": "Apr 2024",
+      "meta": "15 hours · Classroom training",
+      "icon": "cpu",
+      "image": "/media/certificates/arduino-3.webp"
+    },
+    {
+      "title": "Smart Systems Design using Arduino",
+      "subtitle": "Level 2: Internet of Things",
+      "issuer": "Golden Brains Academy",
+      "year": "Feb 2024",
+      "meta": "15 hours · Classroom training",
+      "icon": "cpu",
+      "image": "/media/certificates/arduino-2.webp"
+    },
+    {
+      "title": "Smart Systems Design using Arduino",
+      "subtitle": "Level 1: Fundamentals",
+      "issuer": "Golden Brains Academy",
+      "year": "Oct 2023",
+      "meta": "15 hours · Classroom training",
+      "icon": "cpu",
+      "image": "/media/certificates/arduino-1.webp"
     },
     {
       "title": "Gazathon Hackathon",
-      "issuer": "Healthcare solutions for war-affected areas in Gaza",
-      "year": "2024"
+      "subtitle": "Certificate of appreciation",
+      "issuer": "Al-Quds Club · Al Hussein Technical University",
+      "year": "2024",
+      "meta": "Healthcare solutions for war-affected areas in Gaza",
+      "icon": "trophy",
+      "image": "/media/certificates/gazathon.webp"
+    },
+    {
+      "title": "PHP Certificate",
+      "issuer": "W3Schools",
+      "year": "2025",
+      "icon": "filetype-php"
     },
     {
       "title": "Sumo Robotics Competition",
       "issuer": "Participant",
-      "year": "2024"
+      "year": "2024",
+      "icon": "robot"
     }
   ],
   "skills": [
