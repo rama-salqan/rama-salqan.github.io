@@ -140,6 +140,15 @@
       "image": "/media/certificates/php.webp"
     },
     {
+      "title": "SUMO Robot Contest 2024",
+      "issuer": "Al Hussein Technical University",
+      "year": "Jul 2024",
+      "icon": "robot",
+      "meta": "Built and competed with a robot in the Sumo Robotics Competition",
+      "subtitle": "Certificate of participation",
+      "image": "/media/certificates/sumo.webp"
+    },
+    {
       "title": "Smart Systems Design using Arduino",
       "subtitle": "Level 3: Smart Robotics",
       "issuer": "Golden Brains Academy",
@@ -165,13 +174,6 @@
       "meta": "Healthcare solutions for war-affected areas in Gaza",
       "icon": "trophy",
       "image": "/media/certificates/gazathon.webp"
-    },
-    {
-      "title": "Sumo Robotics Competition",
-      "issuer": "Participant",
-      "year": "2024",
-      "icon": "robot",
-      "meta": "Built and competed with a robot in the Sumo Robotics Competition"
     },
     {
       "title": "Smart Systems Design using Arduino",
